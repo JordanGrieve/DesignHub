@@ -1,16 +1,35 @@
-# React + Vite
+# DesignHub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A one-page website for a made-up design studio in Edinburgh. I built it to practise
+carousels, animation and a layout with a fixed sidebar in React.
 
-Currently, two official plugins are available:
+**Live:** <https://design-hub-navy.vercel.app>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![The DesignHub home page: a fixed sidebar on the left, a large "User-centered" headline in the middle and a list of services on the right](docs/images/home.jpg)
 
-## React Compiler
+It's the front end only. The studio and its portfolio are invented, the contact form doesn't
+send anything, and the Contact Us and other call-to-action buttons are placeholders.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## What's in it
 
-## Expanding the ESLint configuration
+- A hero carousel that plays by itself, with four slides
+- A portfolio carousel
+- A contact section with an accordion and a form
+- A fixed sidebar on wide screens, hidden on small ones. The burger icon is a placeholder and
+  doesn't open a menu
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech stack
+
+- React 19, built with Vite
+- Tailwind CSS 4
+- Embla Carousel and React Alice Carousel
+- Material UI for the accordion, Motion for animation
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the address Vite prints, usually http://localhost:5173.
